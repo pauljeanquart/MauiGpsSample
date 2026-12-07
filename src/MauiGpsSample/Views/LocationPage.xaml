@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiGpsSample.Views.LocationPage"
+             Title="Location">
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="16">
+            <Label Text="Current location" Style="{StaticResource Headline}" />
+
+            <Border Style="{StaticResource Card}">
+                <Grid ColumnDefinitions="Auto,*" RowDefinitions="Auto,Auto,Auto,Auto,Auto"
+                      ColumnSpacing="12" RowSpacing="6">
+                    <Label Text="Latitude"  Grid.Row="0" FontAttributes="Bold" />
+                    <Label x:Name="LatitudeLabel"  Grid.Row="0" Grid.Column="1" Text="–" />
+                    <Label Text="Longitude" Grid.Row="1" FontAttributes="Bold" />
+                    <Label x:Name="LongitudeLabel" Grid.Row="1" Grid.Column="1" Text="–" />
+                    <Label Text="Accuracy"  Grid.Row="2" FontAttributes="Bold" />
+                    <Label x:Name="AccuracyLabel"  Grid.Row="2" Grid.Column="1" Text="–" />
+                    <Label Text="Altitude"  Grid.Row="3" FontAttributes="Bold" />
+                    <Label x:Name="AltitudeLabel"  Grid.Row="3" Grid.Column="1" Text="–" />
+                    <Label Text="Time"      Grid.Row="4" FontAttributes="Bold" />
+                    <Label x:Name="TimeLabel"      Grid.Row="4" Grid.Column="1" Text="–" />
+                </Grid>
+            </Border>
+
+            <Label x:Name="StatusLabel" Style="{StaticResource SubHeadline}" Text="Tap the button to get your location." />
+            <ActivityIndicator x:Name="Busy" IsRunning="False" IsVisible="False" />
+
+            <Button x:Name="GetLocationButton" Text="Get current location" Clicked="OnGetLocationClicked" />
+            <Button x:Name="TrackButton" Text="Start live tracking" Clicked="OnTrackClicked" />
+            <Button x:Name="MapButton" Text="Open in Maps" Clicked="OnOpenMapClicked" IsEnabled="False" />
+            <Button x:Name="DetailsButton" Text="Show as details page" Clicked="OnDetailsClicked" IsEnabled="False" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

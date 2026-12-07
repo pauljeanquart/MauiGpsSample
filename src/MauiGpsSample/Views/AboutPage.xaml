@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiGpsSample.Views.AboutPage"
+             Title="About">
+    <VerticalStackLayout Padding="24" Spacing="16">
+        <Label Text="About" Style="{StaticResource Headline}" />
+        <Border Style="{StaticResource Card}">
+            <VerticalStackLayout Spacing="6">
+                <Label x:Name="AppLabel" FontAttributes="Bold" />
+                <Label x:Name="VersionLabel" />
+                <Label x:Name="DeviceLabel" />
+            </VerticalStackLayout>
+        </Border>
+        <Label Text="Built with .NET MAUI. Navigation uses Shell tabs plus a pushed details page; location uses the MAUI Geolocation API."
+               Style="{StaticResource SubHeadline}" />
+    </VerticalStackLayout>
+</ContentPage>

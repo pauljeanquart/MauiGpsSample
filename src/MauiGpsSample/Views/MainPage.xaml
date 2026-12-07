@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiGpsSample.Views.MainPage"
+             Title="Home">
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="16">
+            <Label Text="MAUI GPS Sample" Style="{StaticResource Headline}" />
+            <Label Text="A small .NET MAUI app with tab navigation, pushed pages and GPS location."
+                   Style="{StaticResource SubHeadline}" />
+
+            <Border Style="{StaticResource Card}">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="Navigate to a details page" FontAttributes="Bold" />
+                    <Entry x:Name="NameEntry" Placeholder="Type something to pass along" />
+                    <Button Text="Open details" Clicked="OnOpenDetailsClicked" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Border Style="{StaticResource Card}">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="Jump to another tab" FontAttributes="Bold" />
+                    <Button Text="Go to Location" Clicked="OnGoToLocationClicked" />
+                </VerticalStackLayout>
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
